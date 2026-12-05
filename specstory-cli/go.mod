@@ -15,8 +15,8 @@ require (
 	charm.land/lipgloss/v2 v2.1.1 // Terminal styling for Go https://github.com/charmbracelet/lipgloss
 	github.com/BurntSushi/toml v1.6.0 // TOML parsing for configuration files
 	github.com/betterleaks/betterleaks v1.10.1 // Detect and redact secrets
-	github.com/charmbracelet/fang v1.0.0 // Styled terminal output for Cobra commands
-	github.com/charmbracelet/glamour v1.0.0
+	github.com/charmbracelet/fang v1.0.1 // Styled terminal output for Cobra commands
+	github.com/charmbracelet/glamour v1.0.1
 	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/fsnotify/fsnotify v1.10.1 // Cross-platform file system event notifications
 	github.com/google/uuid v1.6.0 // Generates and inspects UUIDs
@@ -33,7 +33,7 @@ require (
 	go.opentelemetry.io/otel/trace v1.47.0
 	golang.org/x/term v0.48.0 // terminal and console support
 	golang.org/x/text v0.44.0 // Text processing and Unicode normalization
-	modernc.org/sqlite v1.63.0 // Pure Go SQLite database driver
+	modernc.org/sqlite v1.64.0 // Pure Go SQLite database driver
 )
 
 require (
